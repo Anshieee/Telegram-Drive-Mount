@@ -31,6 +31,10 @@ docs/          Architecture, mount, deploy, installer
 .github/       CI workflows + funding links
 ```
 
+### CI status (temporary)
+
+GitHub Actions CI is currently paused because of an account issue, so checks on pull requests will show as failed even when the code is correct. Please do not worry about the red checks. The maintainer runs the build and tests manually before merging. To help, run `go test ./...` in `agent-go/` and `npm run build` in `web-pwa/` on your machine and note the results in your pull request.
+
 ### Workflow
 
 1. Fork the repo.
@@ -87,6 +91,10 @@ web-pwa/       React + Vite PWA, ưu tiên tiếng Việt, hỗ trợ tiếng An
 docs/          Kiến trúc, mount, deploy, installer
 .github/       CI workflows + funding links
 ```
+
+### Trạng thái CI (tạm thời)
+
+CI trên GitHub Actions đang tạm ngưng vì sự cố tài khoản, nên checks trên pull request sẽ hiện đỏ dù code đúng. Anh/chị đừng lo về các checks đỏ này. Maintainer sẽ chạy build và test thủ công trước khi merge. Để hỗ trợ, hãy chạy `go test ./...` trong `agent-go/` và `npm run build` trong `web-pwa/` trên máy của mình rồi ghi kết quả vào pull request.
 
 ### Quy trình
 
