@@ -10,6 +10,8 @@ Giao diện như Google Drive, mount ổ ảo `T:` trên máy tính, chia sẻ l
 [![License](https://img.shields.io/github/license/ptadigi/Telegram-Drive-Mount)](LICENSE)
 ![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20Docker-blue)
 
+[English](README.en.md) · [Tiếng Việt](README.md)
+
 [Cài đặt](#-cài-đặt-nhanh-1-click) · [Tính năng](#-tính-năng) · [Ảnh giao diện](#-ảnh-giao-diện) · [Tài liệu](#-tài-liệu) · [Đóng góp](CONTRIBUTING.md)
 
 <br/>
@@ -25,7 +27,7 @@ Giao diện như Google Drive, mount ổ ảo `T:` trên máy tính, chia sẻ l
 </div>
 
 ```text
-PWA tiếng Việt  ─▶  td-agent (Go)  ─▶  Telegram (storage)
+Web/PWA (Việt/Anh)  ─▶  td-agent (Go)  ─▶  Telegram (storage)
                      │
                   Mount T:  +  Share link  +  Đa thiết bị
 ```
@@ -122,7 +124,7 @@ curl -fsSL https://raw.githubusercontent.com/ptadigi/Telegram-Drive-Mount/main/d
 | Thành phần | Vai trò |
 |------------|---------|
 | `agent-go/` | Backend Go: API, đồng bộ Telegram, VFS/mount, tray, SQLite, cache |
-| `web-pwa/` | PWA React + Vite + TypeScript (UI tiếng Việt) |
+| `web-pwa/` | PWA React + Vite + TypeScript (UI song ngữ Việt/Anh) |
 | `deploy/` | docker-compose, systemd, script cài 1-click |
 | `installer/` | Inno Setup đóng gói installer Windows |
 
@@ -132,7 +134,7 @@ Chi tiết: **[docs/system-architecture.md](docs/system-architecture.md)**.
 
 ## 🛠️ Phát triển từ mã nguồn
 
-Yêu cầu: **Go 1.23+**, **Node.js 20+**.
+Yêu cầu: **Go 1.25+**, **Node.js 20+**.
 
 ```bash
 # Backend
