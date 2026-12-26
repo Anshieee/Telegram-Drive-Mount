@@ -1,5 +1,7 @@
 # Hướng dẫn cài đặt — Ổ Đĩa Cloud Ảo (Telegram Drive)
 
+
+[English](INSTALL.en.md) · [Tiếng Việt](INSTALL.md)
 Tài liệu này hướng dẫn cài đặt cho **mọi môi trường**: Windows, Linux (Ubuntu/Debian/CentOS), VPS/cPanel, và Docker. Mỗi môi trường đều có **phương án cài nhanh 1 lệnh** (one-click) và phương án thủ công.
 
 > Repo: https://github.com/ptadigi/Telegram-Drive-Mount

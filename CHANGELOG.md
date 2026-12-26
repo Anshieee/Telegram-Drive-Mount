@@ -1,5 +1,77 @@
 # Changelog
 
+> Entries for 1.9.1–1.9.7 were reconstructed on 2026-12-26 from commit messages and GitHub Releases, because this file had not been updated since 1.9.0. Wording follows the original commits; nothing was added beyond them.
+
+## [1.9.7] - 2026-06-23
+
+### Added
+
+- **iOS Apple Shortcut photo backup guide** plus token mint for scheduled photo backup, with server-side dedup.
+
+> Note: the v1.9.7 tag exists, but no GitHub Release was published for it because CI stopped starting jobs on 2026-06-23 (see repository issues). The latest published release before this entry was v1.9.6.
+
+---
+
+## [1.9.6] - 2026-06-21
+
+### Added
+
+- **One-way phone photo backup** to a Telegram Drive Camera folder (File System Access API + dedup, iOS fallback).
+
+### Fixed
+
+- **Dependencies**: bumped vite 7.3.3 to 7.3.5 (dev-server `fs.deny` bypass) and applied `npm audit fix` for babel, back to 0 known vulnerabilities at the time.
+
+---
+
+## [1.9.5] - 2026-06-19
+
+### Fixed
+
+- **File viewer**: re-enabled text selection (regression from 1.9.4).
+- **SSE handlers** now exit on shutdown instead of hanging until a 5-second timeout.
+
+---
+
+## [1.9.4] - 2026-06-14
+
+### Added
+
+- **Multi-select batch move/share**, including a select action in the context menu and mobile select mode.
+
+### Changed
+
+- Disabled text selection in the file list for a more mobile-friendly feel (reverted for the viewer in 1.9.5).
+
+---
+
+## [1.9.3] - 2026-06-14
+
+### Added
+
+- **Telegram API config form** (`api_id` / `api_hash`) in the setup flow (#21).
+- **Full i18n for the login panel.**
+
+---
+
+## [1.9.2] - 2026-06-14
+
+### Fixed
+
+- **Security**: path-traversal guard on public share downloads.
+- **Security**: bounded rate-limiter memory.
+- **Dependencies**: overrode esbuild to >= 0.28.1 to clear the dev-server GHSA advisory, back to 0 known vulnerabilities at the time.
+
+---
+
+## [1.9.1] - 2026-06-14
+
+### Added
+
+- **Real Shared page** with share access tracking (views/downloads and access log).
+
+---
+
 ## [1.9.0] - 2026-06-13
 
 ### Added
